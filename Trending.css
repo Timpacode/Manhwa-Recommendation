@@ -1,0 +1,99 @@
+/* Trending Section Styles */
+.manhwa-list {
+  max-width: 800px !important; /* Reduced max width */
+  margin: 0 auto !important;
+  padding: 10px 0 !important; /* Reduced padding */
+  display: grid !important; /* Change to grid layout */
+  grid-template-columns: repeat(2, 1fr) !important; /* Two items per row */
+  gap: 20px !important; /* Reduced space between items */
+}
+
+/* Each manhwa item */
+.manhwa-item {
+  background-color: #1e1e1e !important;
+  border-radius: 10px !important; /* Slightly reduced border radius */
+  box-shadow: 0 2px 6px rgba(255, 127, 42, 0.3) !important; /* Reduced shadow */
+  overflow: hidden !important;
+  display: flex !important;
+  gap: 10px !important; /* Reduced gap for better spacing */
+  transition: transform 0.3s ease !important;
+  padding: 10px !important; /* Reduced padding inside each item */
+}
+
+/* Image container */
+.manhwa-image-container {
+  flex-shrink: 0 !important;
+  width: 120px !important; /* Reduced width for better proportion */
+  height: 160px !important; /* Reduced height for better proportion */
+  overflow: hidden !important;
+  border-radius: 10px !important; /* Slightly reduced border radius */
+}
+
+.manhwa-image {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+}
+
+/* Info section */
+.manhwa-info {
+  padding: 5px !important; /* Reduced padding for better spacing */
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: space-between !important;
+  flex-grow: 1 !important;
+}
+
+/* Title */
+.manhwa-title {
+  font-size: 1.2rem !important; /* Reduced font size */
+  margin: 10px 0 !important; /* Reduced margin above and below title */
+  color: #ff7f2a !important;
+  font-weight: bold !important; /* Make title bold */
+}
+
+/* Genre and rating */
+.manhwa-genre,
+.manhwa-rating {
+  font-size: 0.9rem !important; /* Reduced font size */
+  margin: 5px 0 !important; /* Reduced margin above and below genre and rating */
+  color: #ccc !important;
+}
+
+/* Description */
+.manhwa-description {
+  font-size: 0.8rem !important; /* Reduced font size */
+  color: #bbb !important;
+  line-height: 1.4 !important; /* Improved line height for readability */
+  margin: 5px 0 !important; /* Reduced margin above and below description */
+}
+
+/* Additional styles from Genre.css */
+.ManhwaLayout {
+  max-width: 1200px !important; /* Ensure the layout is consistent */
+  margin: 40px auto !important; /* Center the layout */
+}
+
+/* Flexbox Layout for Genre Items */
+.GenreItem {
+  display: flex !important;
+  align-items: center !important;
+  background: #1e1e1e !important;
+  border: 2px solid #ffcc00 !important;
+  border-radius: 15px !important;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2) !important;
+  padding: 20px !important;
+  margin-bottom: 15px !important;
+}
+
+/* Rank Box */
+.RankBox {
+  background-color: orange !important;
+  color: black !important;
+  font-weight: bold !important;
+  padding: 20px 30px !important;
+  border-radius: 5px !important;
+  font-size: 25px !important;
+  text-align: center !important;
+  margin-right: 15px !important;
+}

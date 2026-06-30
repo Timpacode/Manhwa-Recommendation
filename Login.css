@@ -1,0 +1,87 @@
+/* Auth Container */
+.auth-container {
+    max-width:  1000px; /* Limits the container width */
+    margin: 40px auto; /* Centers the form container */
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(128, 0, 128, 0.3); /* Shadow effect */
+}
+
+/* Auth Forms */
+.auth-form {
+    color: white;
+}
+
+.auth-form h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input {
+    width: 70%; /* Ensures the input takes up the full width of its container */
+    max-width: 350px; /* Limits the maximum width to 350px */
+    padding: 12px;  /* Adjust padding to make the input more comfortable */
+    font-size: 16px; /* Font size inside the input field */
+    background: rgba(255, 255, 255, 0.1); /* Slight transparent background */
+    border: 1px solid #444;
+    border-radius: 5px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0 auto 10px auto; /* Centers the input field horizontally */
+    display: block; /* Makes the input a block-level element */
+}
+
+/* Focus State for Inputs */
+.form-group input:focus {
+    outline: none;
+    border-color: purple;
+    box-shadow: 0 0 5px rgba(128, 0, 128, 0.5);
+}
+
+/* Auth Button */
+.auth-button {
+    width: 100%; /* Full width of the container */
+    padding: 12px;
+    background-color: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    max-width: 350px; /* Matches button width with input fields */
+    margin: 20px auto 0 auto; /* Centers the button horizontally */
+}
+
+.auth-button:hover {
+    background-color: #6a0dad;
+}
+
+/* Form Links */
+.auth-form p {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.auth-form a {
+    color: #b19cd9;
+    text-decoration: none;
+}
+
+.auth-form a:hover {
+    text-decoration: underline;
+}

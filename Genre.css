@@ -1,0 +1,98 @@
+
+p {
+  font-size: small; 
+}
+
+/* Manhwa List Layout */
+.ManhwaLayout{
+  max-width: 1200px;
+  margin: 40px auto;
+}
+
+/* Manhwa Item */
+.GenreItem {
+  display: flex;
+  align-items: center;
+  background: #1e1e1e;
+  border: 2px solid #ffcc00;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  margin-bottom: 15px;
+  
+}
+
+/* Rank Box */
+.RankBox {
+  background-color: orange;
+  color: black;
+  font-weight: bold;
+  padding: 20px 30px;
+  border-radius: 5px;
+  font-size: 25px;
+  text-align: center;
+  margin-right: 15px;
+}
+
+/* Manhwa Image */
+.GenreItem img {
+  width: 200px;
+  height: auto;
+  object-fit: cover;
+  border-radius: 5px;
+  margin-right: 15px;
+}
+
+/* Manhwa Content */
+.GenreContent {
+  text-align: left;
+  flex: 1;
+  margin-bottom: 80px;
+}
+
+/* Title */
+.GenreContent h2 {
+  font-size: 30px;
+  color: #ddd;
+  margin-bottom: 5px;
+}
+
+/* Description */
+.GenreContent p {
+  font-size: 20px;
+  color: #bbb;
+  text-align: justify;
+}
+
+
+@media (max-width: 768px) {
+  
+  .GenreItem {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+   
+
+  .GenreItem img {
+    width: 100%;
+    height: auto;
+    margin-right: 0;
+    margin-bottom: 15px;
+  }
+  .TopInfo p {
+    font-size: 12px;
+
+  }
+ 
+  .GenreContent {
+    margin-bottom: 20px;
+
+  }.GenreContent h2 {
+    font-size: 20px;
+  }
+
+ 
+  .GenreContent p {
+    font-size: 12px;
+  }
+}
